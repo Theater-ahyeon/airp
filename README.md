@@ -4,6 +4,36 @@
 
 ---
 
+<!-- theater-ahyeon-readme-refresh: 2026-12-19 -->
+
+## At a glance
+
+A project maintained in the Theater-ahyeon GitHub workspace.
+
+| | |
+| --- | --- |
+| Primary technology | JavaScript / TypeScript |
+| Default branch | `main` |
+| Local start | `npm install && npm run dev` |
+
+### Repository map
+
+```text
+AIRP 主界面设计.pdf
+bin/
+design-system/
+docs/
+generated-images/
+index.html
+NEXT.md
+package.json
+```
+
+### Documentation
+
+Continue with [docs/](docs/).
+
+---
 ## 核心特性
 
 1. **超长聊天（万楼级）流畅运行**：基于 TanStack Virtual 的动态虚拟化滚动机制，单楼渲染耗时 < 0.2ms，万楼冷启动重放 < 400ms，彻底消除传统酒馆卡顿问题。
